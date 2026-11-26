@@ -14,11 +14,8 @@ og_image: https://stay-hungry-time.github.io/assets/img/tutorial_logo.png
   <p style="font-size: 1.2em; color: #666; margin-bottom: 5px;">
     Tutorial at <strong>SIGIR 2026 and SIGIR-AP 2026</strong>
   </p>
-  <p style="font-size: 1em; color: #888; margin: 0 0 2px 0;">
-    📅 TBD &nbsp;|&nbsp; <a href="https://www.sigir-ap.org/sigir-ap-2026" target="_blank">SIGIR-AP 2026</a>
-  </p>
-  <p style="font-size: 1em; color: #888; margin: 2px 0;">
-    📅 Monday, 20 July 2026, 13:30–17:00 &nbsp;|&nbsp; <a href="https://sigir2026.org/en-AU/pages/program/accepted-tutorials" target="_blank">SIGIR 2026</a>
+  <p style="font-size: 1em; color: #888;">
+    📅 Sunday, 13 December 2026, 09:00–12:30 &nbsp;|&nbsp; 📍 Angsana Theatre 3 &nbsp;|&nbsp; <a href="https://www.sigir-ap.org/sigir-ap-2026" target="_blank">SIGIR-AP 2026</a>
   </p>
   <p style="margin-top: 15px;">
     <a href="{{ '/utility-tutorial/material/' | relative_url }}" style="display: inline-block; background: #3b5998; color: #fff; padding: 10px 28px; border-radius: 5px; text-decoration: none; font-weight: bold;">
@@ -57,11 +54,11 @@ This tutorial aims to generate broader attention to utility-centric retrieval is
 
 <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 30px; padding: 20px 0;">
 
-  <!-- Speaker 1: Hengran Zhang -->
+  <!-- Speaker 1: Keping Bi -->
   <div style="text-align: center; width: 220px;">
-    <img src="{{ '/assets/img/people/hengran.jpg' | relative_url }}" alt="Hengran Zhang" style="width: 200px; height: 200px; border-radius: 8px; object-fit: cover;">
+    <img src="{{ '/assets/img/people/keping2.jpg' | relative_url }}" alt="Keping Bi" style="width: 200px; height: 200px; border-radius: 8px; object-fit: cover;">
     <p style="margin: 8px 0 2px 0; font-weight: bold;">
-      <a href="https://hengran.github.io" target="_blank">Hengran Zhang</a>
+      <a href="https://kepingbi.github.io" target="_blank">Keping Bi</a>
     </p>
     <p style="font-size: 0.85em; color: #666; margin: 0;">ICT, CAS</p>
   </div>
@@ -75,16 +72,7 @@ This tutorial aims to generate broader attention to utility-centric retrieval is
     <p style="font-size: 0.85em; color: #666; margin: 0;">ICT, CAS</p>
   </div>
 
-  <!-- Speaker 3: Keping Bi -->
-  <div style="text-align: center; width: 220px;">
-    <img src="{{ '/assets/img/people/keping2.jpg' | relative_url }}" alt="Keping Bi" style="width: 200px; height: 200px; border-radius: 8px; object-fit: cover;">
-    <p style="margin: 8px 0 2px 0; font-weight: bold;">
-      <a href="https://kepingbi.github.io" target="_blank">Keping Bi</a>
-    </p>
-    <p style="font-size: 0.85em; color: #666; margin: 0;">ICT, CAS</p>
-  </div>
-
-  <!-- Speaker 4: Jiafeng Guo -->
+  <!-- Speaker 3: Jiafeng Guo -->
   <div style="text-align: center; width: 220px;">
     <img src="{{ '/assets/img/people/jiafeng.jpg' | relative_url }}" alt="Jiafeng Guo" style="width: 200px; height: 200px; border-radius: 8px; object-fit: cover;">
     <p style="margin: 8px 0 2px 0; font-weight: bold;">
@@ -100,14 +88,7 @@ This tutorial aims to generate broader attention to utility-centric retrieval is
 <!-- ==================== SCHEDULE: SIGIR-AP 2026 ==================== -->
 <h2 id="schedule-sigir-ap-2026">Schedule for SIGIR-AP 2026 Tutorial</h2>
 
-<p><em>TBD</em></p>
-
-<hr>
-
-<!-- ==================== SCHEDULE: SIGIR 2026 ==================== -->
-<h2 id="schedule-sigir-2026">Schedule for SIGIR 2026 Tutorial</h2>
-
-<p><em>Format: Half-day (3.5-hour) lecture-style tutorial. Monday, 20 July 2026.</em></p>
+<p><em>Format: Half-day (3.5-hour) lecture-style tutorial. Sunday, 13 December 2026, Angsana Theatre 3.</em></p>
 
 <style>
   table.schedule td:nth-child(3), table.schedule th:nth-child(3) { white-space: nowrap; }
@@ -122,38 +103,38 @@ This tutorial aims to generate broader attention to utility-centric retrieval is
   </thead>
   <tbody>
     <tr style="background: #f9f9f9;">
-      <td colspan="3" style="font-weight: bold; text-align: center;">First Half (13:30–15:00)</td>
+      <td colspan="3" style="font-weight: bold; text-align: center;">First Half (09:00–10:30)</td>
     </tr>
     <tr>
-      <td>13:30–14:10</td>
+      <td>09:00–09:40</td>
       <td><strong>Section 1:</strong> Introduction & Foundations</td>
       <td>Keping Bi</td>
     </tr>
     <tr>
-      <td>14:10–15:00</td>
+      <td>09:40–10:30</td>
       <td><strong>Section 2:</strong> What Is LLM-Centric Utility?</td>
       <td>Keping Bi</td>
     </tr>
     <tr>
-      <td>15:00–15:30</td>
+      <td>10:30–11:00</td>
       <td><em>☕ Coffee Break</em></td>
       <td>—</td>
     </tr>
     <tr style="background: #f9f9f9;">
-      <td colspan="3" style="font-weight: bold; text-align: center;">Second Half (15:30–17:00)</td>
+      <td colspan="3" style="font-weight: bold; text-align: center;">Second Half (11:00–12:30)</td>
     </tr>
     <tr>
-      <td>15:30–16:10</td>
+      <td>11:00–11:40</td>
       <td><strong>Section 3:</strong> Utility Modeling & Optimization</td>
-      <td>Hengran Zhang</td>
-    </tr>
-    <tr>
-      <td>16:10–16:50</td>
-      <td><strong>Section 4:</strong> Utility in Agentic RAG</td>
       <td>Keping Bi</td>
     </tr>
     <tr>
-      <td>16:50–17:00</td>
+      <td>11:40–12:20</td>
+      <td><strong>Section 4:</strong> Utility in Agentic RAG</td>
+      <td>Minghao Tang</td>
+    </tr>
+    <tr>
+      <td>12:20–12:30</td>
       <td><strong>Section 5:</strong> Open Problems & Q&A</td>
       <td>Keping Bi</td>
     </tr>
