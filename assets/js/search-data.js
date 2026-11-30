@@ -369,6 +369,11 @@ ninja.data = [{
           description: "",
           section: "Resources",handler: () => {
               window.location.href = "/resources/deltanet/";
+            },},{id: "resources-interpreting-inkling-2-mini",
+          title: 'Interpreting Inkling 2 Mini',
+          description: "",
+          section: "Resources",handler: () => {
+              window.location.href = "/resources/inkling-2-mini/";
             },},{
       id: 'light-theme',
       title: 'Change theme to light',
