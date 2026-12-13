@@ -15,7 +15,7 @@ og_image: https://stay-hungry-time.github.io/assets/img/tutorial_logo.png
     Tutorial at <strong>SIGIR 2026 and SIGIR-AP 2026</strong>
   </p>
   <p style="font-size: 1em; color: #888;">
-    📅 Sunday, 13 December 2026, 09:00–12:30 &nbsp;|&nbsp; 📍 Angsana Theatre 3 &nbsp;|&nbsp; <a href="https://www.sigir-ap.org/sigir-ap-2026" target="_blank">SIGIR-AP 2026</a>
+    📅 Sunday, 13 December 2026, 09:00–12:30 &nbsp;|&nbsp; 📍 Angsana Theatre 5 &nbsp;|&nbsp; <a href="https://www.sigir-ap.org/sigir-ap-2026" target="_blank">SIGIR-AP 2026</a>
   </p>
   <p style="margin-top: 15px;">
     <a href="{{ '/utility-tutorial/material/' | relative_url }}" style="display: inline-block; background: #3b5998; color: #fff; padding: 10px 28px; border-radius: 5px; text-decoration: none; font-weight: bold;">
@@ -88,7 +88,7 @@ This tutorial aims to generate broader attention to utility-centric retrieval is
 <!-- ==================== SCHEDULE: SIGIR-AP 2026 ==================== -->
 <h2 id="schedule-sigir-ap-2026">Schedule for SIGIR-AP 2026 Tutorial</h2>
 
-<p><em>Format: Half-day (3.5-hour) lecture-style tutorial. Sunday, 13 December 2026, Angsana Theatre 3.</em></p>
+<p><em>Format: Half-day (3.5-hour) lecture-style tutorial. Sunday, 13 December 2026, Angsana Theatre 5.</em></p>
 
 <style>
   table.schedule td:nth-child(3), table.schedule th:nth-child(3) { white-space: nowrap; }
