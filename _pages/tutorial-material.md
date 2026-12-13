@@ -32,7 +32,7 @@ nav: false
     <h4 style="margin-bottom: 10px;">Full Slides</h4>
     <p style="font-size: 0.9em; color: #666;">All Sections (complete tutorial)</p>
     <p style="margin-top: 10px;">
-      <a href="{{ '/assets/pdf/utility_tutorial_full.pdf' | relative_url }}" target="_blank">📄 Slides (PDF, 17MB)</a>
+      <a href="{{ '/assets/pdf/utility_tutorial_full.pdf' | relative_url }}" target="_blank">📄 Slides (PDF, 14MB)</a>
     </p>
   </div>
 
